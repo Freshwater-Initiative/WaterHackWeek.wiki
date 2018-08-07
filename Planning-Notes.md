@@ -6,9 +6,9 @@ Aug 17: Draft but live website on the old Freshwater webpage.
 Develop content on old website. Test links, etc.  
 Sept 10: Circulate application beginning of September.   
 
-Modules and Project in NSF.
+Modules and Project in NSF: 4 modules and 4 project examples for webinar.  We still need to go through the process to expand projects and tutorials during the week - focus on broadening outside of hydrology. 
 
-Tutorials needed
+Tutorials needed - everything besides hydrology
 
 Christina To Do - follow up with COEnv on timeline for the website. if we put an application out with a link to the old website are we stuck ?  
 
